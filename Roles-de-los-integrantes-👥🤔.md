@@ -1,5 +1,5 @@
 # Roles de equipo 👨‍💻
-__Para la estructura organizacional de este proyecto el grupo opta por dividir los roles de la siguiente manera:
+__Para la estructura organizacional de este proyecto el grupo opta por dividir los roles de la siguiente manera:__
 
 ****Nombre | Nahuel
 Rol | Scrum Master 📚
