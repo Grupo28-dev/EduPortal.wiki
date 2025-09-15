@@ -1,0 +1,1 @@
+* Link al excel: https://docs.google.com/spreadsheets/d/1P6mMH4YnuqJBQmUtg3HVwFQoHdL04Zr1/edit?gid=265374846#gid=265374846
