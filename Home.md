@@ -29,7 +29,7 @@ Luego de anunciado el sprint 1 realizamos una daily poniendo los puntos a trabaj
 
 
 ## 🗓️ Daily del 15/09/2025
-Revisión final de sprint 1 y retroalimentación grupal
+Revisión final de sprint 1 y retroalimentación grupal:
 
 ``Prueba de web ensamblada y de script de backend``✅
 
