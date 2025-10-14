@@ -43,3 +43,16 @@ Revisión final de sprint 1 y retroalimentación grupal:
 
 ``Puesta en común de formato de commits según modulo Proyecto Integrador``💭
 
+## 🗓️ Daily del 11/10/2025
+
+``Vista de puntos alcanzados hasta la fecha``🤔
+
+``Corrección de errores``❌
+
+## 🗓️ Daily del 13/10/2025
+
+``Deploy del servicio``🌐
+
+``Pruebas de Lighthouse y W3C``✅
+
+``Entrega del sprint``✉️
